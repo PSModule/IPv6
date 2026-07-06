@@ -4,7 +4,7 @@ IPv6 is intended to be a PowerShell module for managing IPv6 networking.
 
 ## Status
 
-This repository is currently a placeholder. The module source still contains scaffold code, so there are no supported commands or usage examples to document yet.
+This repository is currently a placeholder. The module source still contains template scaffold commands used by tests, but no supported IPv6-focused commands or usage examples are available yet.
 
 ## Documentation
 
