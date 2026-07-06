@@ -6,7 +6,11 @@ IPv6 is intended to be a PowerShell module for managing IPv6 networking.
 
 This repository is currently a placeholder. The module source currently contains only template scaffold commands used by tests, and those commands are not IPv6-focused public API.
 
-No supported IPv6-focused commands or usage examples are available yet. The module is not ready for general installation; contributors can run the repository tests locally with Pester while implementation work is pending.
+No supported IPv6-focused commands or usage examples are available yet. The module is not ready for general installation; contributors can run the repository tests locally with Pester while implementation work is pending:
+
+```powershell
+Invoke-Pester
+```
 
 ## Documentation
 
